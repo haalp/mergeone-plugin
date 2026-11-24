@@ -1,11 +1,13 @@
 ---
 name: before-you-open-a-pr
-description: "Use before opening a pull request, or when asked to open a PR, push this for review, or submit this change. Asks the mergeone gate whether the change duplicates a recent or open PR, so you link to it instead of opening another."
+description: "Use before opening a pull request by any route: gh pr create, the /ship command, or when asked to open a PR, ship this, push this for review, or submit this change. Asks the mergeone gate whether the change duplicates a recent or open PR, so you link to it instead of opening another."
 ---
 
 # Before you open a PR
 
-Check for a duplicate once, before `gh pr create` or any equivalent.
+Check for a duplicate once, before `gh pr create`, `/ship`, or any other step that opens a pull request. `/ship`
+opens one when the branch has none, so on a branch without a pull request the check comes first; on a branch that
+already has one, there is nothing to check here.
 
 The check needs the repository's PR memory, which the mergeone MCP server exposes as `gate_similar`. It is available
 when the repository's `.mcp.json` starts `mergeone mcp` (`mergeone init --mcp --write` writes it) and the policy has

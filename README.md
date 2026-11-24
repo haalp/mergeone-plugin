@@ -30,7 +30,7 @@ In your repository, run `/mergeone:init` (or `mergeone init --mcp --write`), set
 | piece | what it does |
 |---|---|
 | skill `ask-the-gate` | asks the gate before a merge — `mergeone pr`, or the repository's `gate_decide` MCP tool when it has one; `pass` allows it, `hold` requests the named route, `block` stops. Shows the head SHA and the rule |
-| skill `before-you-open-a-pr` | checks for a duplicate before a PR is opened (`gate_similar`, when the repository's MCP server and PR memory are set up); links the existing PR instead of opening another |
+| skill `before-you-open-a-pr` | checks for a duplicate before a PR is opened, by `gh pr create`, `/ship` or any other route (`gate_similar`, when the repository's MCP server and PR memory are set up); links the existing PR instead of opening another |
 | skill `setup-mergeone` | install, `mergeone init`, `mergeone doctor`, `mergeone connect` for the optional portal, what `.mergeone.yaml` holds, shadow mode for the first week, `mergeone policy test`, a self-hosted `/v1/systemone` model, keys in `.env` |
 | `/mergeone:pr <N>` | runs `mergeone pr <owner/repo> <N>` and explains the verdict in two sentences; on a hold or block, `mergeone explain` for the rule that matched and the nearest one that did not |
 | `/mergeone:init` | runs `mergeone init --mcp --write` |
