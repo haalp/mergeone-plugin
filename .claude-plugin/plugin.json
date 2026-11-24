@@ -1,7 +1,7 @@
 {
   "name": "mergeone",
   "displayName": "mergeone",
-  "version": "0.6.0",
+  "version": "0.7.1",
   "description": "A merge gateway for agent pull requests: ask the gate before merging, check for duplicates before opening a PR. Skills and commands around the mergeone CLI; it never merges or closes anything.",
   "author": {
     "name": "haalp",
